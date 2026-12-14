@@ -3,14 +3,13 @@
 
 <body>
   <p align="center"> <img
-      src="https://64.media.tumblr.com/db31d7b1b01a2f5348910e39e95a1ead/f523d7918f16309e-97/s640x960/5765d82762dc7c7794f767d3c5ac55e8278a2863.jpg"
+      src="https://i.pinimg.com/736x/4c/63/9c/4c639cd17304b74ba3558e0b80b66180.jpg"
       width="600"></p>
   <p align="center"> <img
       src="https://64.media.tumblr.com/4795120b4f46f9f7a9c680a2c22448bf/297ed9eb228703a6-a3/s640x960/3892aeff5be97548762a140d0fcdc31e01ac20e6.gifv"
       width="600"></p>
-  <p align="center"> <img src="https://files.catbox.moe/tvesv5.png" width="300">
+  <p align="center"> <img src="https://media.discordapp.net/attachments/1186790348966592613/1575747589616312411/cooltext519885517225462.png?ex=6b20298d&is=6b1ed80d&hm=14b07963ce09066002c1656e0b0c7a44b77a9d7154b8934893651207703ee55c&format=webp&quality=lossless" width="450">
   </p>
-<h2 align="center"> Rabbit or <i>HABIT?</i></h2> 
 
 <p align="center"> evan/dirk/tyler</p> 
 
